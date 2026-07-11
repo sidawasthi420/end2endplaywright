@@ -32,6 +32,8 @@ export default defineConfig({
     trace: 'on-first-retry',
     headless: true,
     //browserName: 'webkit',          //used to select browser for run
+    //trace: 'retain-on-failure',     //on, off
+    //screenshot: on,                 //off, retain-on-failure
   },
   //Default timeout in playwright is 30 seconds
   timeout: 60 * 1000,       //for every step and component in playwright
