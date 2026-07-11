@@ -18,7 +18,7 @@ test('validate the title of the page', async function({browser}){              /
         page.waitForLoadState();
 });
 
-test.only('validate the title of the page 1', async ({browser}) => {                //arrow function
+test('validate the title of the page 1', async ({browser}) => {                //arrow function
         const context = await browser.newContext();               //create a new incognito browser context (no cookies or cache)
         const page = await context.newPage(); 
         await page.goto('https://nutrienagsolutions.com/');
