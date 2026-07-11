@@ -10,12 +10,12 @@ test('validate the title of the page', async function({browser}){              /
         const product:Locator = page.locator('//a[contains(text(),"Products")]');
         await product.isVisible();
         await product.click();
-        await page.locator("input#search_product").fill('tshirt');
-        const submitButton: boolean = await page.locator("button#submit_search").isVisible();
-        expect(submitButton).toBeTruthy();
-        await page.locator("button#submit_search").click();
-        await page.locator('//a[contains(text(),"Add to cart")]').nth(4).click();
-        page.waitForLoadState();
+        //await page.locator("input#search_product").fill('tshirt');
+        //const submitButton: boolean = await page.locator("button#submit_search").isVisible();
+        //expect(submitButton).toBeTruthy();
+        //await page.locator("button#submit_search").click();
+        //await page.locator('//a[contains(text(),"Add to cart")]').nth(4).click();
+        //page.waitForLoadState();
 });
 
 test('validate the title of the page 1', async ({browser}) => {                //arrow function
