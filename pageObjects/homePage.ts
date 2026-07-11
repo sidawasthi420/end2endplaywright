@@ -14,7 +14,7 @@ export class HomePage {
     async navigateToProducts(){
         await this.product.isVisible();
         //await this.product.screenshot({path:'partialScreenshotProducts.png'});
-        await this.product.click();
+        //await this.product.click();
     }
 
     async searchForProduct(product: string){
