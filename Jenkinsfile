@@ -32,7 +32,7 @@ pipeline {
 
         stage('Run Tests') {
             steps {
-                bat 'npm run test --reporter=html'
+                bat 'npx playwright test'
             }
         }
     }
