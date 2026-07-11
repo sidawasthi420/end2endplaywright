@@ -1,16 +1,17 @@
 import { Page } from "@playwright/test";
-import { HomePage } from "./homePage";
+import { HomePageShivoham } from "../pageObjects/homePageShivoham";
+import { HomePage } from "../pageObjects/homePage";
 
 export class MainClass {
+    readonly page: Page;
+    readonly objectHomePage: HomePageShivoham;
+    readonly homepage: HomePage;
 
-    page: Page;
-    homepage: HomePage;
-
-    constructor(page: Page)
-        {
-            this.page = page;
-            this.homepage = new HomePage(page);
-        }
+    constructor(page: Page) {
+        this.page = page;
+        this.objectHomePage = new HomePageShivoham(page);
+        this.homepage = new HomePage(page);
+    }
 
     async goTo(url1: string){
         console.log(url1);
@@ -22,4 +23,4 @@ export class MainClass {
         //expect(this.page.screenshot()).toMatchSnapshot('landingPage.png');
         //page.locator()     //Method to identify element on webpage    [CSS or xpath]
     }
-}
+    };
